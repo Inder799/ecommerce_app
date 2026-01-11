@@ -1,0 +1,3 @@
+Sorting by price, etc
+Create sign up page Create a new account
+Protected Route implementation
